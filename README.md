@@ -60,7 +60,7 @@ What to analyze?   1 = whole domain or an OU   2 = a single group
 Where to save the report? Folder or file (Enter = ...\AD-Nesting_contoso.local_20261201-1000.html):
 ```
 
-Non-interactive (e.g. scheduled task):
+**Usage examples:** (e.g. scheduled task):
 
 ```powershell
 # whole domain
@@ -147,7 +147,7 @@ Get-ChildItem -Recurse *.ps1 | Unblock-File
 .\Export-ADNesting.ps1
 ```
 
-Senza domande (es. attività pianificata):
+**Esempi di utilizzo:** (es. attività pianificata):
 
 ```powershell
 .\Export-ADNesting.ps1 -Language it -Domain contoso.local -OutFile C:\Report
