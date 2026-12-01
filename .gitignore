@@ -1,0 +1,14 @@
+# Report generati: contengono dati reali della directory / generated reports contain real directory data
+*.html
+*.htm
+!examples/*.html
+*.csv
+
+# Sistema / OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
